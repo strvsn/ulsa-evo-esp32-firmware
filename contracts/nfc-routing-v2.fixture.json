@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "serialHex": "1234567890AB",
+  "nfcFragment": "nfc=v2-1234567890ab",
+  "advertisedSerialHex": "1234567890AB",
+  "legacyApplicationServiceDataBytes": 14,
+  "nfcApplicationServiceDataBytes": 20,
+  "legacyAdvertisementBytesWithNfc": 31
+}
